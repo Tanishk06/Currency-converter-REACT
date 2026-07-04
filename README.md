@@ -1,16 +1,66 @@
-# React + Vite
+# Currency Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive currency converter built with **React** and **Tailwind CSS** that fetches real-time exchange rates using a custom React Hook. The application allows users to convert currencies instantly, swap currencies, and select from hundreds of supported currencies.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Real-time currency exchange rates
+- Swap between currencies
+- Instant currency conversion
+- 300+ supported currencies
+- Built with reusable React components
+- Responsive UI using Tailwind CSS
+- Custom React Hook for API fetching
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Tailwind CSS
+- JavaScript (ES6+)
+- Vite
+- Currency API
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src
+├── components
+│   ├── InputBox.jsx
+│   └── index.js
+├── hooks
+│   └── useCurrencyInfo.js
+├── assets
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Concepts Practiced
+
+- React Components
+- Props
+- State Management (`useState`)
+- Side Effects (`useEffect`)
+- Custom Hooks
+- Controlled Components
+- Event Handling
+- API Fetching
+- Conditional Rendering
+- Component Reusability
+
+## Screenshot
+
+![Main screen](./Screenshots/home.png)
+
+## Conversion Example
+
+![Conversion](./Screenshots/conversion.png)
+
+## Installation
+
+```bash
+git clone <your-repository-url>
+cd currency-converter
+npm install
+npm run dev
+```
